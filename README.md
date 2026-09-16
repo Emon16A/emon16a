@@ -1,6 +1,6 @@
 # Hi, I'm Saiful Islam Emon
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1000&color=1E3A8A&center=true&vCenter=true&width=700&lines=Software+Engineer+%40+ACI+Limited;Frontend%2C+Full-Stack+%26+Mobile+Developer;React%2C+Next.js%2C+TypeScript%2C+Flutter;Based+in+Dhaka%2C+Bangladesh)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1000&color=1E3A8A&center=true&vCenter=true&width=700&lines=Software+Engineer;Frontend%2C+Full-Stack+%26+Mobile+Developer;React%2C+Next.js%2C+TypeScript%2C+Flutter;Based+in+Dhaka%2C+Bangladesh)](https://git.io/typing-svg)
 
 Frontend, full-stack, and mobile app developer building polished digital products with React, Next.js, TypeScript, Tailwind CSS, and mobile-ready application workflows.
 
